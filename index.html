@@ -1,0 +1,921 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Adtucon / Whitelistpro – Scam Warning | Affiliate Community Report</title>
+<meta name="description" content="Documented evidence of Adtucon (formerly Whitelistpro / Bhblasted Srl) withholding refunds, delivering unstable accounts, and inventing policies not present in signed contracts.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Playfair+Display:wght@900&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --red: #e8001d;
+    --dark: #0a0a0a;
+    --mid: #111111;
+    --border: #222;
+    --text: #e0e0e0;
+    --muted: #666;
+    --accent: #ff3333;
+    --warn: #ffcc00;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: var(--dark);
+    color: var(--text);
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 14px;
+    line-height: 1.7;
+    overflow-x: hidden;
+  }
+
+  /* TICKER */
+  .ticker {
+    background: var(--red);
+    color: white;
+    padding: 8px 0;
+    overflow: hidden;
+    white-space: nowrap;
+    font-family: 'Space Mono', monospace;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+  }
+  .ticker-inner {
+    display: inline-block;
+    animation: ticker 30s linear infinite;
+  }
+  @keyframes ticker {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+  }
+
+  /* HERO */
+  .hero {
+    border-bottom: 1px solid var(--border);
+    padding: 80px 40px 60px;
+    max-width: 1100px;
+    margin: 0 auto;
+    position: relative;
+  }
+
+  .hero::before {
+    content: 'WARNING';
+    position: absolute;
+    top: 40px;
+    right: 40px;
+    font-family: 'Playfair Display', serif;
+    font-size: 120px;
+    font-weight: 900;
+    color: rgba(232, 0, 29, 0.06);
+    letter-spacing: -0.02em;
+    line-height: 1;
+    pointer-events: none;
+  }
+
+  .label {
+    display: inline-block;
+    background: var(--red);
+    color: white;
+    font-family: 'Space Mono', monospace;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+    padding: 4px 12px;
+    margin-bottom: 24px;
+    text-transform: uppercase;
+  }
+
+  h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(42px, 7vw, 88px);
+    font-weight: 900;
+    line-height: 0.95;
+    letter-spacing: -0.02em;
+    color: white;
+    margin-bottom: 16px;
+  }
+
+  h1 span {
+    color: var(--red);
+  }
+
+  .hero-sub {
+    font-size: 13px;
+    color: var(--muted);
+    max-width: 600px;
+    margin-top: 24px;
+    border-left: 2px solid var(--red);
+    padding-left: 16px;
+  }
+
+  .aka {
+    margin-top: 32px;
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+
+  .aka-tag {
+    border: 1px solid var(--border);
+    padding: 6px 14px;
+    font-size: 11px;
+    color: var(--muted);
+    font-family: 'Space Mono', monospace;
+    letter-spacing: 0.1em;
+  }
+
+  .aka-tag strong {
+    color: var(--warn);
+  }
+
+  /* STATS BAR */
+  .stats-bar {
+    background: var(--mid);
+    border-bottom: 1px solid var(--border);
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .stat {
+    padding: 32px 40px;
+    border-right: 1px solid var(--border);
+  }
+  .stat:last-child { border-right: none; }
+
+  .stat-num {
+    font-family: 'Playfair Display', serif;
+    font-size: 48px;
+    font-weight: 900;
+    color: var(--red);
+    line-height: 1;
+    display: block;
+  }
+
+  .stat-label {
+    font-size: 11px;
+    color: var(--muted);
+    text-transform: uppercase;
+    letter-spacing: 0.15em;
+    margin-top: 8px;
+    display: block;
+  }
+
+  /* MAIN CONTENT */
+  .main {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 40px;
+  }
+
+  .section {
+    border-bottom: 1px solid var(--border);
+    padding: 60px 0;
+  }
+
+  .section-label {
+    font-family: 'Space Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 0.25em;
+    color: var(--red);
+    text-transform: uppercase;
+    margin-bottom: 32px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .section-label::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: var(--border);
+  }
+
+  h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    font-weight: 900;
+    color: white;
+    margin-bottom: 24px;
+    line-height: 1.1;
+  }
+
+  p {
+    color: #aaa;
+    margin-bottom: 16px;
+    max-width: 720px;
+  }
+
+  /* EVIDENCE GRID */
+  .evidence-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1px;
+    background: var(--border);
+    margin-top: 32px;
+  }
+
+  .evidence-card {
+    background: var(--mid);
+    padding: 32px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .evidence-card::before {
+    content: attr(data-num);
+    position: absolute;
+    top: -10px;
+    right: 16px;
+    font-family: 'Playfair Display', serif;
+    font-size: 80px;
+    font-weight: 900;
+    color: rgba(232, 0, 29, 0.08);
+    line-height: 1;
+  }
+
+  .evidence-card h3 {
+    font-family: 'Space Mono', monospace;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    color: var(--warn);
+    text-transform: uppercase;
+    margin-bottom: 12px;
+  }
+
+  .evidence-card p {
+    font-size: 13px;
+    color: #999;
+    margin: 0;
+    max-width: none;
+  }
+
+  /* CHAT EVIDENCE */
+  .chat-block {
+    background: var(--mid);
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--red);
+    padding: 24px 28px;
+    margin: 16px 0;
+    font-size: 13px;
+  }
+
+  .chat-block .sender {
+    font-family: 'Space Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 0.15em;
+    color: var(--red);
+    text-transform: uppercase;
+    margin-bottom: 8px;
+  }
+
+  .chat-block .message {
+    color: #ccc;
+    font-style: italic;
+  }
+
+  .chat-block .note {
+    margin-top: 12px;
+    font-size: 11px;
+    color: var(--muted);
+    padding-top: 12px;
+    border-top: 1px solid var(--border);
+  }
+
+  .highlight {
+    background: rgba(232, 0, 29, 0.15);
+    border: 1px solid rgba(232, 0, 29, 0.3);
+    padding: 2px 6px;
+    color: #ff6666;
+  }
+
+  /* TIMELINE */
+  .timeline {
+    position: relative;
+    padding-left: 32px;
+    margin-top: 32px;
+  }
+
+  .timeline::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 1px;
+    background: var(--border);
+  }
+
+  .timeline-item {
+    position: relative;
+    padding-bottom: 32px;
+  }
+
+  .timeline-item::before {
+    content: '';
+    position: absolute;
+    left: -36px;
+    top: 6px;
+    width: 8px;
+    height: 8px;
+    background: var(--red);
+  }
+
+  .timeline-date {
+    font-family: 'Space Mono', monospace;
+    font-size: 10px;
+    color: var(--red);
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    margin-bottom: 6px;
+  }
+
+  .timeline-title {
+    color: white;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 6px;
+  }
+
+  .timeline-body {
+    color: #888;
+    font-size: 12px;
+    max-width: 600px;
+  }
+
+  /* REVIEWS */
+  .reviews-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin-top: 32px;
+  }
+
+  .review-card {
+    background: var(--mid);
+    border: 1px solid var(--border);
+    padding: 24px;
+    transition: border-color 0.2s;
+  }
+
+  .review-card:hover {
+    border-color: var(--red);
+  }
+
+  .review-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 12px;
+  }
+
+  .reviewer-name {
+    font-family: 'Space Mono', monospace;
+    font-size: 11px;
+    font-weight: 700;
+    color: white;
+  }
+
+  .reviewer-country {
+    font-size: 10px;
+    color: var(--muted);
+    margin-top: 2px;
+  }
+
+  .review-rating {
+    color: var(--red);
+    font-size: 12px;
+    letter-spacing: 2px;
+  }
+
+  .review-title {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--warn);
+    margin-bottom: 8px;
+  }
+
+  .review-text {
+    font-size: 12px;
+    color: #888;
+    line-height: 1.6;
+    max-width: none;
+    margin: 0;
+  }
+
+  .review-date {
+    margin-top: 12px;
+    font-size: 10px;
+    color: var(--muted);
+    font-family: 'Space Mono', monospace;
+  }
+
+  /* LEGAL */
+  .legal-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1px;
+    background: var(--border);
+    margin-top: 32px;
+  }
+
+  .legal-card {
+    background: var(--mid);
+    padding: 28px;
+  }
+
+  .legal-card .law-ref {
+    font-family: 'Space Mono', monospace;
+    font-size: 9px;
+    color: var(--red);
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+  }
+
+  .legal-card h3 {
+    font-size: 13px;
+    color: white;
+    margin-bottom: 8px;
+    font-weight: 700;
+  }
+
+  .legal-card p {
+    font-size: 11px;
+    color: #777;
+    margin: 0;
+    max-width: none;
+  }
+
+  /* CORPORATE */
+  .corp-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 24px;
+    font-size: 12px;
+  }
+
+  .corp-table th {
+    font-family: 'Space Mono', monospace;
+    font-size: 9px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--muted);
+    text-align: left;
+    padding: 10px 16px;
+    border-bottom: 1px solid var(--border);
+    background: var(--dark);
+  }
+
+  .corp-table td {
+    padding: 14px 16px;
+    border-bottom: 1px solid var(--border);
+    color: #bbb;
+  }
+
+  .corp-table td:first-child {
+    color: var(--warn);
+    font-family: 'Space Mono', monospace;
+    font-size: 10px;
+  }
+
+  /* CTA */
+  .cta-section {
+    background: var(--red);
+    padding: 60px 40px;
+    text-align: center;
+  }
+
+  .cta-section h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 48px;
+    color: white;
+    margin-bottom: 16px;
+  }
+
+  .cta-section p {
+    color: rgba(255,255,255,0.8);
+    max-width: 600px;
+    margin: 0 auto 32px;
+    font-size: 13px;
+  }
+
+  .cta-btn {
+    display: inline-block;
+    background: white;
+    color: var(--red);
+    font-family: 'Space Mono', monospace;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.15em;
+    padding: 16px 36px;
+    text-decoration: none;
+    text-transform: uppercase;
+    transition: opacity 0.2s;
+  }
+
+  .cta-btn:hover { opacity: 0.85; }
+
+  /* FOOTER */
+  footer {
+    background: var(--dark);
+    border-top: 1px solid var(--border);
+    padding: 40px;
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: gap;
+  }
+
+  footer p {
+    font-size: 11px;
+    color: var(--muted);
+    max-width: none;
+    margin: 0;
+  }
+
+  /* PATTERN */
+  .pattern-block {
+    background-image: repeating-linear-gradient(
+      45deg,
+      transparent,
+      transparent 10px,
+      rgba(232,0,29,0.03) 10px,
+      rgba(232,0,29,0.03) 11px
+    );
+  }
+
+  @media (max-width: 768px) {
+    .stats-bar { grid-template-columns: 1fr 1fr; }
+    .evidence-grid { grid-template-columns: 1fr; }
+    .reviews-grid { grid-template-columns: 1fr; }
+    .legal-grid { grid-template-columns: 1fr; }
+    .hero { padding: 60px 24px 40px; }
+    .hero::before { display: none; }
+    .main { padding: 0 24px; }
+    h1 { font-size: 42px; }
+    .stat { padding: 24px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- TICKER -->
+<div class="ticker">
+  <span class="ticker-inner">
+    ⚠ ADTUCON WARNING &nbsp;•&nbsp; FORMERLY WHITELISTPRO &nbsp;•&nbsp; BHBLASTED SRL &nbsp;•&nbsp; STRION INC &nbsp;•&nbsp; 60 DAY REFUND POLICY DOES NOT EXIST IN SIGNED CONTRACT &nbsp;•&nbsp; MULTIPLE VICTIMS ACROSS EU &nbsp;•&nbsp; ACCOUNTS BANNED AFTER FIRST AD &nbsp;•&nbsp; CLASS ACTION BEING ORGANISED &nbsp;•&nbsp; AFFILIATE COMMUNITY WARNING &nbsp;•&nbsp; ⚠ ADTUCON WARNING &nbsp;•&nbsp; FORMERLY WHITELISTPRO &nbsp;•&nbsp; BHBLASTED SRL &nbsp;•&nbsp; STRION INC &nbsp;•&nbsp; 60 DAY REFUND POLICY DOES NOT EXIST IN SIGNED CONTRACT &nbsp;•&nbsp; MULTIPLE VICTIMS ACROSS EU &nbsp;•&nbsp; ACCOUNTS BANNED AFTER FIRST AD &nbsp;•&nbsp; CLASS ACTION BEING ORGANISED &nbsp;•&nbsp; AFFILIATE COMMUNITY WARNING &nbsp;•&nbsp;
+  </span>
+</div>
+
+<!-- HERO -->
+<div class="hero pattern-block">
+  <div class="label">Affiliate Community Warning</div>
+  <h1>Adtucon<br><span>Exposed.</span></h1>
+  <p class="hero-sub">
+    Documented evidence of systematic refund fraud, non-existent contractual policies, and unstable account delivery. Affecting clients across EU, UK, Brazil, and beyond.
+  </p>
+  <div class="aka">
+    <div class="aka-tag">Also known as: <strong>Whitelistpro</strong></div>
+    <div class="aka-tag">Parent company: <strong>Bhblasted Srl</strong></div>
+    <div class="aka-tag">US Entity: <strong>Strion Inc.</strong></div>
+    <div class="aka-tag">Legal Rep: <strong>Giammarco Di Battista</strong></div>
+    <div class="aka-tag">Domain: <strong>adtucon.io</strong></div>
+  </div>
+</div>
+
+<!-- STATS -->
+<div class="stats-bar">
+  <div class="stat">
+    <span class="stat-num">60</span>
+    <span class="stat-label">Business days invented refund delay</span>
+  </div>
+  <div class="stat">
+    <span class="stat-num">120+</span>
+    <span class="stat-label">Days one client has waited with no refund</span>
+  </div>
+  <div class="stat">
+    <span class="stat-num">$0</span>
+    <span class="stat-label">Spent by multiple clients before account ban</span>
+  </div>
+  <div class="stat">
+    <span class="stat-num">3×</span>
+    <span class="stat-label">Company name changes to avoid accountability</span>
+  </div>
+</div>
+
+<!-- MAIN -->
+<div class="main">
+
+  <!-- WHAT IS HAPPENING -->
+  <div class="section">
+    <div class="section-label">The Pattern</div>
+    <h2>What Adtucon Does</h2>
+    <p>Adtucon (formerly Whitelistpro, operated by Bhblasted Srl / Strion Inc.) collects advance payments from media buyers and affiliate marketers ranging from $1,000 to $5,000+, promising access to stable whitelisted advertising accounts on Meta, TikTok, and other platforms.</p>
+    <p>What follows is a documented, repeating pattern across multiple clients, countries, and time periods:</p>
+
+    <div class="evidence-grid">
+      <div class="evidence-card" data-num="01">
+        <h3>Accounts Fail Immediately</h3>
+        <p>Delivered accounts are unstable and get banned after the first ad — or never delivered at all. Clients wait weeks with no usable account while their ad budget sits locked on the platform.</p>
+      </div>
+      <div class="evidence-card" data-num="02">
+        <h3>Refund Blocked With Invented Policy</h3>
+        <p>When clients request a refund, they are told a "60 business day" waiting period applies. This policy does not exist in any clause of the signed Terms and Conditions. It is invented verbally after payment.</p>
+      </div>
+      <div class="evidence-card" data-num="03">
+        <h3>60 Days Become 120+</h3>
+        <p>Clients who wait the full 60 days are then told to wait longer. One Trustpilot reviewer has now waited over 120 days with no refund and continues to receive excuses.</p>
+      </div>
+      <div class="evidence-card" data-num="04">
+        <h3>Script-Based Support, No Resolution</h3>
+        <p>Support agents (Lino, Luca, Sara, Ilaria, and others) repeat identical copy-paste responses. No one has decision-making authority. Tickets are closed without resolution.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- DOCUMENTED CONVERSATIONS -->
+  <div class="section">
+    <div class="section-label">Direct Evidence</div>
+    <h2>What They Said — On Record</h2>
+    <p>The following are documented exchanges with Adtucon representatives, preserved as screenshots.</p>
+
+    <div class="chat-block">
+      <div class="sender">Adtucon Rep — Pre-Payment Confirmation</div>
+      <div class="message">"About the refund we can provide it, of the not spent budget allocated in your dashboard. And yes, we provide other accounts every time you get banned."</div>
+      <div class="note">✓ Written confirmation of refund policy — <span class="highlight">no timeframe or conditions mentioned</span>. Client proceeded with $1,100 payment based on this representation.</div>
+    </div>
+
+    <div class="chat-block">
+      <div class="sender">Lino (Adtucon Support) — Post-Payment, Refund Request</div>
+      <div class="message">"Yes, 60 business days is the required time to process the refund; this is company policy and management's decision. It cannot be disputed or expedited!"</div>
+      <div class="note">✗ <span class="highlight">This policy does not exist in the signed Terms and Conditions.</span> The phrase "60 business days" appears nowhere in the contract dated 08/04/2026.</div>
+    </div>
+
+    <div class="chat-block">
+      <div class="sender">Luca (Adtucon Management) — When Challenged</div>
+      <div class="message">"The refund procedure, including methods and timing, is governed by the signed contract. Your lawyer can read and verify its contents directly."</div>
+      <div class="note">✗ <span class="highlight">False.</span> The signed contract contains no refund timeframe. Luca's claim is factually incorrect and verifiable by reading the document.</div>
+    </div>
+
+    <div class="chat-block">
+      <div class="sender">Luca (Adtucon Management) — New Obstacle Invented</div>
+      <div class="message">"In order to formally initiate the refund request, it is necessary to complete the form that has already been sent to you. Without completing the form, the procedure cannot be formally initiated."</div>
+      <div class="note">✗ <span class="highlight">No ClickUp form is mentioned anywhere in the signed Terms and Conditions.</span> This is a new condition invented to delay the refund process further.</div>
+    </div>
+  </div>
+
+  <!-- TIMELINE -->
+  <div class="section">
+    <div class="section-label">Case Timeline</div>
+    <h2>How This Unfolds</h2>
+
+    <div class="timeline">
+      <div class="timeline-item">
+        <div class="timeline-date">Step 1 — Onboarding</div>
+        <div class="timeline-title">Client deposits advance payment ($1,000–$5,000+)</div>
+        <div class="timeline-body">Rep confirms refund of unspent budget verbally. No conditions, no timeframes mentioned. Client proceeds based on this assurance.</div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-date">Step 2 — Account Delivery</div>
+        <div class="timeline-title">Account banned after first ad (or never delivered)</div>
+        <div class="timeline-body">Client spends $0 of their deposit. Account collapses. Support says "this doesn't depend on us."</div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-date">Step 3 — Refund Request</div>
+        <div class="timeline-title">Invented "60 business day" policy appears</div>
+        <div class="timeline-body">Policy not in contract. Presented as non-negotiable. Cannot be disputed or expedited per their own support.</div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-date">Step 4 — New Forms & Obstacles</div>
+        <div class="timeline-title">Additional requirements invented post-contract</div>
+        <div class="timeline-body">ClickUp forms, Slack channels, new verification — all used to extend delays. None present in signed agreement.</div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-date">Step 5 — Endless Waiting</div>
+        <div class="timeline-title">60 days become 120+ with no refund</div>
+        <div class="timeline-body">Documented by multiple Trustpilot reviewers. Money never returned. Client gives up or pursues legal action.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TRUSTPILOT REVIEWS -->
+  <div class="section">
+    <div class="section-label">Community Reports</div>
+    <h2>What Others Are Saying</h2>
+    <p>The following reviews are publicly available on Trustpilot and document an identical pattern across multiple clients from different countries.</p>
+
+    <div class="reviews-grid">
+      <div class="review-card">
+        <div class="review-header">
+          <div>
+            <div class="reviewer-name">Kristian Pedersen</div>
+            <div class="reviewer-country">🇳🇴 Norway · 11 reviews</div>
+          </div>
+          <div class="review-rating">★☆☆☆☆</div>
+        </div>
+        <div class="review-title">As another review has said</div>
+        <p class="review-text">This company does not give out refunds. First they say their refund policy is 60 days. Then you wait for 60 days and they just give stupid excuses. Now I have already waited over 120 days.</p>
+        <div class="review-date">January 25, 2026 · Trustpilot</div>
+      </div>
+
+      <div class="review-card">
+        <div class="review-header">
+          <div>
+            <div class="reviewer-name">Петро Василько</div>
+            <div class="reviewer-country">🇵🇱 Poland · 1 review</div>
+          </div>
+          <div class="review-rating">★☆☆☆☆</div>
+        </div>
+        <div class="review-title">Thieves and scammers, be careful!</div>
+        <p class="review-text">We sent them money months ago, they stopped having accounts that we wanted, and now it's over 4 months (they said max 60 days) and they still haven't refunded us. They keep coming with excuses that make no sense.</p>
+        <div class="review-date">March 1, 2026 · Trustpilot</div>
+      </div>
+
+      <div class="review-card">
+        <div class="review-header">
+          <div>
+            <div class="reviewer-name">gabriel "BielBragaz" batista</div>
+            <div class="reviewer-country">🇧🇷 Brazil · 1 review</div>
+          </div>
+          <div class="review-rating">★☆☆☆☆</div>
+        </div>
+        <div class="review-title">$1,120 Locked. Service Not Delivered.</div>
+        <p class="review-text">I waited over 3 weeks and NOTHING was delivered. A parade of agents all repeating "we understand your frustration" — but no one solved anything. They told me the refund could take up to 60 days. Sixty days to return money that was paid instantly and never used. Adtucon (formerly Whitelist Pro) is the worst agency I have dealt with in 4 years of paid traffic.</p>
+        <div class="review-date">July 24, 2025 · Trustpilot</div>
+      </div>
+
+      <div class="review-card">
+        <div class="review-header">
+          <div>
+            <div class="reviewer-name">Stefano Bernardi</div>
+            <div class="reviewer-country">🇮🇹 Italy · 1 review</div>
+          </div>
+          <div class="review-rating">★☆☆☆☆</div>
+        </div>
+        <div class="review-title">Thieves don't trust them!</div>
+        <p class="review-text">After almost a month I never managed to launch 1 campaign. Accounts collapsed shortly after warm-up. They said "this doesn't depend on us." I requested new accounts — they never arrived. I spent almost 500 euros on warm-up and asked for a refund of 800 remaining. They told me to wait 2 months. I found out they are doing this to many others. I am organising a website and class action. If you have proof, contact me on Telegram: @StefanoBernardiML</p>
+        <div class="review-date">April 14, 2026 · Trustpilot</div>
+      </div>
+
+      <div class="review-card">
+        <div class="review-header">
+          <div>
+            <div class="reviewer-name">Bloom And Love</div>
+            <div class="reviewer-country">🇫🇷 France · 1 review</div>
+          </div>
+          <div class="review-rating">★☆☆☆☆</div>
+        </div>
+        <div class="review-title">Be careful</div>
+        <p class="review-text">I asked for a refund of my top-up almost 2 months ago. I was never able to spend a single dollar and it's been 50 days since I asked for the refund and I still haven't received it. Be very careful with this company.</p>
+        <div class="review-date">February 18, 2026 · Trustpilot</div>
+      </div>
+
+      <div class="review-card">
+        <div class="review-header">
+          <div>
+            <div class="reviewer-name">Kirin Kirin</div>
+            <div class="reviewer-country">🇰🇭 Cambodia · 2 reviews</div>
+          </div>
+          <div class="review-rating">★☆☆☆☆</div>
+        </div>
+        <div class="review-title">Where is my refund</div>
+        <p class="review-text">Still waiting. No response. No refund.</p>
+        <div class="review-date">February 25, 2026 · Trustpilot</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- LEGAL BASIS -->
+  <div class="section">
+    <div class="section-label">Legal Analysis</div>
+    <h2>Why This Is Illegal</h2>
+    <p>The conduct documented here is not merely poor service — it constitutes violations of Italian consumer law and EU regulations.</p>
+
+    <div class="legal-grid">
+      <div class="legal-card">
+        <div class="law-ref">Italian Civil Code · Art. 1337</div>
+        <h3>Pre-Contractual Bad Faith</h3>
+        <p>Representatives confirmed refund terms verbally before payment with no conditions. The subsequent imposition of a 60-day policy constitutes culpa in contrahendo — bad faith in pre-contractual negotiations.</p>
+      </div>
+      <div class="legal-card">
+        <div class="law-ref">Italian Civil Code · Art. 1218 & 1375</div>
+        <h3>Breach of Contract</h3>
+        <p>Refusing refunds within a reasonable timeframe and imposing conditions absent from the signed contract constitutes a breach of the obligation to perform in good faith.</p>
+      </div>
+      <div class="legal-card">
+        <div class="law-ref">EU Directive 2005/29/EC</div>
+        <h3>Unfair Commercial Practices</h3>
+        <p>Inventing policies not present in contracts, withholding funds with false justifications, and stating disputes "cannot be escalated" are unfair commercial practices under EU law.</p>
+      </div>
+      <div class="legal-card">
+        <div class="law-ref">Codice del Consumo · D.Lgs 206/2005</div>
+        <h3>Consumer Information Obligations</h3>
+        <p>Under Italian consumer law, refund conditions and processing times must be clearly disclosed before contract execution. Omitting these and presenting them post-payment is a legal violation.</p>
+      </div>
+      <div class="legal-card">
+        <div class="law-ref">EU Directive 2011/83/EU</div>
+        <h3>Consumer Rights Directive</h3>
+        <p>EU consumers are entitled to clear pre-contractual information about service conditions. This right applies regardless of the governing law clause in a B2C contract.</p>
+      </div>
+      <div class="legal-card">
+        <div class="law-ref">GDPR · Reg. 2016/679</div>
+        <h3>Data & Transparency</h3>
+        <p>Collecting personal and financial data while operating under misleading terms may trigger GDPR complaints with the CNPD (Portugal) and Garante (Italy).</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- CORPORATE STRUCTURE -->
+  <div class="section">
+    <div class="section-label">Corporate Structure</div>
+    <h2>Who Is Behind Adtucon</h2>
+    <p>Adtucon has changed names multiple times. This is the documented corporate structure as of the signed contract.</p>
+
+    <table class="corp-table">
+      <thead>
+        <tr>
+          <th>Entity</th>
+          <th>Details</th>
+          <th>Role</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Bhblasted Srl Società Benefit</td>
+          <td>Registered Italy · Licensor of "Adtucon" trademark</td>
+          <td>Platform Owner / IP Holder</td>
+        </tr>
+        <tr>
+          <td>Strion Inc.</td>
+          <td>490 Post St Ste 500, San Francisco, CA · EIN: 33-4666635</td>
+          <td>Contracting Entity</td>
+        </tr>
+        <tr>
+          <td>Giammarco Di Battista</td>
+          <td>Legal Representative · <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="ed84838b8281888a8c81ad8f858f818c9e998889c38e8280">[email&#160;protected]</a></td>
+          <td>Named Legal Representative</td>
+        </tr>
+        <tr>
+          <td>Whitelistpro / Whitelist.pro</td>
+          <td>Previous brand name — still active on Trustpilot with similar reviews</td>
+          <td>Former Identity</td>
+        </tr>
+        <tr>
+          <td><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="c2a1adafb2aea3abacb6b182a3a6b6b7a1adacecabad">[email&#160;protected]</a></td>
+          <td>Official complaints channel per T&C</td>
+          <td>Legal Contact</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- WHAT TO DO -->
+  <div class="section">
+    <div class="section-label">If You Are a Victim</div>
+    <h2>What You Can Do</h2>
+
+    <div class="timeline">
+      <div class="timeline-item">
+        <div class="timeline-date">Action 1</div>
+        <div class="timeline-title">Send a formal complaint email to <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="aecdc1c3dec2cfc7c0daddeecfcadadbcdc1c080c7c1">[email&#160;protected]</a></div>
+        <div class="timeline-body">Cite the specific clause they claim justifies the 60-day period. Ask them to provide it in writing. They cannot, because it does not exist.</div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-date">Action 2</div>
+        <div class="timeline-title">File with ADR-INTESA / Mediatori del Digitale</div>
+        <div class="timeline-body">This is the dispute resolution mechanism in their own contract. File at mediatorideldigitale.it. It is free and they are contractually bound to participate.</div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-date">Action 3</div>
+        <div class="timeline-title">File complaints with consumer authorities</div>
+        <div class="timeline-body">Italy: AGCM (agcm.it) · Portugal: DECO / Direção Geral do Consumidor · EU: ECC-Net (eccnet.eu)</div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-date">Action 4</div>
+        <div class="timeline-title">Join the class action being organised in Italy</div>
+        <div class="timeline-body">Contact @StefanoBernardiML on Telegram. He is collecting evidence and names from all affected clients for a coordinated legal action.</div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-date">Action 5</div>
+        <div class="timeline-title">Share your experience publicly</div>
+        <div class="timeline-body">Trustpilot · STM Forum · AffiliateFix · BlackHatWorld · iGaming Telegram communities. Every public review prevents another affiliate from losing their money.</div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<!-- CTA -->
+<div class="cta-section">
+  <h2>Were You Affected?</h2>
+  <p>If Adtucon has withheld your refund, delivered unstable accounts, or presented you with policies not in your contract — your experience matters. Share it publicly and join others taking legal action.</p>
+  <a href="https://www.trustpilot.com/evaluate/adtucon.io" target="_blank" class="cta-btn">Leave a Trustpilot Review</a>
+</div>
+
+<!-- FOOTER -->
+<div class
